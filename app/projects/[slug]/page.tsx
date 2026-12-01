@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 
-import projectsData from "@/app/data/projects.json";
-import ProjectDetailsLayout from "@/app/components/project/ProjectDetailsLayout";
-import type { ProjectItem } from "@/app/types/project";
-import Loading from "@/app/components/ui/Loading";
+import { projects as projectsData } from "@/data/template.json";
+import ProjectDetailsLayout from "@/components/project/ProjectDetailsLayout";
+import type { ProjectItem } from "@/types/template.type";
+import Loading from "@/components/ui/Loading";
 
 const projects = projectsData.projects as ProjectItem[];
 type PageProps = { params: Promise<{ slug: string }> };

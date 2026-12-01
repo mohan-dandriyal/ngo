@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import BlogDetailsLayout from "@/app/components/blog/BlogDetailsLayout";
+import BlogDetailsLayout from "@/components/blog/BlogDetailsLayout";
 
-import blog from "@/app/data/blog.json";
-import type { Blog } from "@/app/types/blog";
+import { blog } from "@/data/template.json";
+import type { Blog } from "@/types/template.type";
 import { Suspense } from "react";
-import Loading from "@/app/components/ui/Loading";
+import Loading from "@/components/ui/Loading";
 
 const posts = blog.blog as Blog[];
 

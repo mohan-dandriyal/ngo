@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import OurWorkLayout from "@/app/components/our-work/OurWorkLayout";
+import OurWorkLayout from "@/components/our-work/OurWorkLayout";
 
 export const metadata: Metadata = {
   title: "Our Work",

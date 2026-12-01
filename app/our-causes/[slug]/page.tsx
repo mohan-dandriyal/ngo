@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 
-import causesData from "@/app/data/causes.json";
-import CauseDetailsLayout from "@/app/components/causes/CauseDetailsLayout";
-import type { CauseItem } from "@/app/types/causes";
-import Loading from "@/app/components/ui/Loading";
+import { causes as causesData } from "@/data/template.json";
+import CauseDetailsLayout from "@/components/causes/CauseDetailsLayout";
+import type { CauseItem } from "@/types/template.type";
+import Loading from "@/components/ui/Loading";
 
 const causes = causesData.causes as CauseItem[];
 type PageProps = { params: Promise<{ slug: string }> };

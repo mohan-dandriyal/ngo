@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import SuccessStoriesLayout from "@/app/components/success-stories/SuccessStoriesLayout";
-import storiesData from "@/app/data/success-stories.json";
+import SuccessStoriesLayout from "@/components/success-stories/SuccessStoriesLayout";
+import { successStories as storiesData } from "@/data/template.json";
 
 export const metadata: Metadata = {
   title: "Success Stories",

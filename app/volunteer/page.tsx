@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import InnerPagesBanner from "@/app/components/layouts/InnerPageBanner";
-import VolunteerSection from "@/app/components/volunteer/VolunteerSection";
-import volunteerData from "@/app/data/volunteer.json";
+import InnerPagesBanner from "@/components/layouts/InnerPageBanner";
+import VolunteerSection from "@/components/volunteer/VolunteerSection";
+import { volunteer as volunteerData } from "@/data/template.json";
 
 export const metadata: Metadata = {
   title: "Volunteer With Us",
@@ -13,8 +13,6 @@ export default function VolunteerPage() {
     <main>
       <InnerPagesBanner
         image={volunteerData.hero.image}
-        badge={volunteerData.hero.badge}
-        description={volunteerData.hero.description}
         breadcrumbs={volunteerData.hero.breadcrumbs}
       >
         {volunteerData.hero.title}

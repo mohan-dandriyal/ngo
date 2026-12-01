@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import GalleryLayout from "@/app/components/gallery/GalleryLayout";
-import galleryData from "@/app/data/gallery.json";
+import GalleryLayout from "@/components/gallery/GalleryLayout";
+import { gallery as galleryData } from "@/data/template.json";
 
 export const metadata: Metadata = {
   title: "Impact Gallery",

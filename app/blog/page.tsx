@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import React from "react";
-import BlogSections from "@/app/components/blog/BlogSections";
-import blogData from "@/app/data/blog.json";
+import BlogSections from "@/components/blog/BlogSections";
+import { blog as blogData } from "@/data/template.json";
 
 export const metadata: Metadata = {
   title: "Field Journal & Blog",

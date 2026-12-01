@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import ProjectLayout from "@/app/components/project/ProjectLayout";
-import projectsData from "@/app/data/projects.json";
+import ProjectLayout from "@/components/project/ProjectLayout";
+import { projects as projectsData } from "@/data/template.json";
 
 export const metadata: Metadata = {
   title: "Our Programs",

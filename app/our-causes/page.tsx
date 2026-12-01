@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import CausesLayout from "@/app/components/causes/CausesLayout";
-import causesData from "@/app/data/causes.json";
+import CausesLayout from "@/components/causes/CausesLayout";
+import { causes as causesData } from "@/data/template.json";
 
 export const metadata: Metadata = {
   title: "Our Causes",

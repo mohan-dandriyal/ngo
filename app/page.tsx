@@ -1,18 +1,18 @@
-import AboutSection from "./components/home/Aboutsection";
-import BlogSection from "./components/home/BlogSection";
-import HeroSection from "./components/home/HeroSection";
-import OurCausesSection from "./components/home/OurCausesSection";
-import OurWorks from "./components/home/Ourworks";
-import StatsSection from "./components/home/Statssection";
-import TestimonialsSection from "./components/home/Testimonialssection";
-import Faq from "./components/programs/Faq";
-import FixedBackgroundSection from "./components/ui/Fixedbackgroundsection";
+import AboutSection from "@/components/home/Aboutsection";
+import BlogSection from "@/components/home/BlogSection";
+import HeroSection from "@/components/home/HeroSection";
+import OurCausesSection from "@/components/home/OurCausesSection";
+import OurWorks from "@/components/home/Ourworks";
+import StatsSection from "@/components/home/Statssection";
+import TestimonialsSection from "@/components/home/Testimonialssection";
+import Faq from "@/components/programs/Faq";
+import FixedBackgroundSection from "@/components/ui/Fixedbackgroundsection";
 
-import about from "@/app/data/about.json";
+import { about } from "@/data/template.json";
 
 export default function Home() {
   return (
-    <main className="overflow-hidden bg-[#faf8f5]">
+    <main className="overflow-hidden bg-[#ffffff]">
       <HeroSection />
 
       <AboutSection
